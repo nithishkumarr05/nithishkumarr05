@@ -1,57 +1,80 @@
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nithishkumarr05"><img src="https://www.gitskins.com/api/readme-reference/hero?username=nithishkumarr05&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="R.NITHISH KUMAR profile banner" /></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=nithishkumarr05">
+  <img src="https://www.gitskins.com/api/readme-reference/hero?username=nithishkumarr05&theme=neon&role=Full%20Stack%20Developer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="R.NITHISH KUMAR profile banner" />
+</a>
 
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20HTML%20%C2%B7%20JavaScript%20%C2%B7%20CSS;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Full+Stack+Developer;MERN+Stack+%C2%B7+JavaScript+%C2%B7+TypeScript;Building+fast%2C+responsive+web+apps;Always+coding+%C2%B7+learning+%C2%B7+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<a href="https://github.com/nithishkumarr05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
+<a href="https://github.com/nithishkumarr05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/nithish-kumar-r-0156b9292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=nithishkumarr05&label=Profile+Views&color=7B5CFF&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/nithishkumarr05?label=Followers&style=for-the-badge&color=00FFA3&labelColor=0d1117" alt="Followers" />
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
 ## ⚡ whoami
 
 ```typescript
 const nithishkumarr05: Developer = {
-  name:      "R.NITHISH KUMAR",
+  name:      "R. NITHISH KUMAR",
   role:      "Full Stack Developer",
   location:  "Building from the open web",
-  currently: "building in public",
-  stack:     ["HTML", "JavaScript", "CSS", "SCSS", "Python", "TypeScript"],
+  currently: "Shipping full-stack apps in public",
+  coreStack: ["MongoDB", "Express.js", "React", "Node.js"],
+  languages: ["JavaScript", "TypeScript", "HTML5", "CSS3", "Python"],
   mantra:    "Make useful things, then make them delightful 🚀",
 };
 ```
 
-> Frontend or full-stack engineer
-> 
-> **Collaborations welcome when they are meaningful 🤝**
+> **Full Stack Developer** crafting clean interfaces and scalable backends.
+>
+> **Open to meaningful collaborations and product builds 🤝**
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
 ## ⚔️ Tech Arsenal
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html%2Cjavascript%2Ccss%2Cpython%2Ctypescript%2Cphp&perline=8&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,html,css,js,ts,python&perline=9&theme=dark" alt="Tech stack icons" />
 
 <br/><br/>
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+**🔥 MERN Stack**
 
-<img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/SCSS-c6538c?style=for-the-badge&amp;labelColor=0d1117" alt="SCSS" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&amp;labelColor=0d1117" alt="PHP" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+
+<br/><br/>
+
+**🎨 Frontend & Languages**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
 ## 🌌 Featured Projects
 
@@ -59,68 +82,68 @@ const nithishkumarr05: Developer = {
 <tr>
 <td width="50%" valign="top">
 
-**Gemstone-Mineral-Jewelry-Store**
+### 💎 Gemstone & Mineral Jewelry Store
+Responsive storefront interface designed for browsing handcrafted jewelry and mineral collections.
 
-A featured build from this profile.
+`HTML5` · `CSS3` · `Responsive UI`
 
-`HTML` · `0 stars`
-
-<a href="https://github.com/nithishkumarr05/Gemstone-Mineral-Jewelry-Store"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+<a href="https://github.com/nithishkumarr05/Gemstone-Mineral-Jewelry-Store"><img src="https://img.shields.io/badge/View_Code-7B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-**Virtual-Reality-Gaming-Lounge**
+### 🥽 Virtual Reality Gaming Lounge
+Immersive landing experience and booking showcase built for a modern VR gaming venue.
 
-A featured build from this profile.
+`HTML5` · `CSS3` · `Interactive UI`
 
-`HTML` · `0 stars`
-
-<a href="https://github.com/nithishkumarr05/Virtual-Reality-Gaming-Lounge"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+<a href="https://github.com/nithishkumarr05/Virtual-Reality-Gaming-Lounge"><img src="https://img.shields.io/badge/View_Code-7B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**Commercial-Property-Insurance-Broker**
+### 🏢 Commercial Property Insurance Broker
+Clean, conversion-focused corporate web portal tailored for commercial insurance brokerage services.
 
-A featured build from this profile.
+`HTML5` · `CSS3` · `Business Web`
 
-`HTML` · `0 stars`
-
-<a href="https://github.com/nithishkumarr05/Commercial-Property-Insurance-Broker"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+<a href="https://github.com/nithishkumarr05/Commercial-Property-Insurance-Broker"><img src="https://img.shields.io/badge/View_Code-7B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-**Window-Cleaning-Service-Residential-Commercial-**
+### 🪟 Window Cleaning Service Portal
+Service showcase and quote-ready website for residential and commercial cleaning operations.
 
-A featured build from this profile.
+`HTML5` · `CSS3` · `Service UI`
 
-`HTML` · `0 stars`
-
-<a href="https://github.com/nithishkumarr05/Window-Cleaning-Service-Residential-Commercial-"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+<a href="https://github.com/nithishkumarr05/Window-Cleaning-Service-Residential-Commercial-"><img src="https://img.shields.io/badge/View_Code-7B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+<summary><b>📂 More Work Samples</b> &nbsp;<i>(click to expand)</i></summary>
 
 <br/>
 
-- **Gastroenterology-Digestive-Health-Clinic** — Featured work · <a href="https://github.com/nithishkumarr05/Gastroenterology-Digestive-Health-Clinic"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **haka-solutions** — Featured work · <a href="https://github.com/nithishkumarr05/haka-solutions"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **Party-Hall-Banquet-Venue** — Featured work · <a href="https://github.com/nithishkumarr05/Party-Hall-Banquet-Venue"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **Wedding-Cake-Dessert-Table-Designer** — Featured work · <a href="https://github.com/nithishkumarr05/Wedding-Cake-Dessert-Table-Designer"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+| Project | Focus | Repository |
+| :--- | :--- | :---: |
+| **Gastroenterology & Digestive Health Clinic** | Healthcare web portal | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishkumarr05/Gastroenterology-Digestive-Health-Clinic) |
+| **Haka Solutions** | Corporate agency website | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishkumarr05/haka-solutions) |
+| **Party Hall & Banquet Venue** | Event venue showcase | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishkumarr05/Party-Hall-Banquet-Venue) |
+| **Wedding Cake & Dessert Table Designer** | Custom bakery portfolio | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/nithishkumarr05/Wedding-Cake-Dessert-Table-Designer) |
 
 </details>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -128,26 +151,24 @@ A featured build from this profile.
 
 <br/>
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=nithishkumarr05&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+<img src="https://www.gitskins.com/api/section/heatmap?username=nithishkumarr05&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168271139%3Fu%3D76d18f40315c12c3b7ae797abbee4de5f8ee93a8%26v%3D4" width="100%" alt="Contribution activity heatmap" />
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=nithishkumarr05&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168271139%3Fu%3D76d18f40315c12c3b7ae797abbee4de5f8ee93a8%26v%3D4" alt="nithishkumarr05 heatmap visual" />
-</p>
+## 🏆 Highlights
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+- 🚀 **Full-Stack Builder:** 60+ public repositories spanning frontend interfaces and full-stack applications
+- ⚙️ **Core Focus:** MERN Stack (`MongoDB`, `Express.js`, `React`, `Node.js`)
+- 🧠 **Interests:** Responsive UI/UX, AI/ML integration, and workflow automation
+- 🤝 **Open to:** Freelance builds, open-source contributions, and full-stack roles
 
-## 🏆 Beyond the Code
-
-* 🧠 **Profile signal:** 57 contributions in the last year
-* 🚀 **Builder energy:** 60 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/divider?username=nithishkumarr05&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
 <div align="center">
 
@@ -155,10 +176,11 @@ A featured build from this profile.
 
 I build useful software and enjoy turning ambitious ideas into working products.
 
-<a href="https://github.com/nithishkumarr05"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
+<a href="https://github.com/nithishkumarr05"><img src="https://img.shields.io/badge/Start_a_Conversation-7B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="Start a conversation" /></a>
+<a href="https://www.linkedin.com/in/nithish-kumar-r-0156b9292/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
-***⭐ From [R.NITHISH KUMAR](https://github.com/nithishkumarr05) · built with code, AI & a little chaos 😈***
+***⭐ From [R. NITHISH KUMAR](https://github.com/nithishkumarr05) · built with code, AI & a little chaos 😈***
 
 </div>
