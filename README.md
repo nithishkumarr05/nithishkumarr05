@@ -23,7 +23,7 @@
 ```typescript
 const nithishkumarr05: Developer = {
   name:      "R.NITHISH KUMAR",
-  role:      "Frontend or full-stack engineer",
+  role:      "Full Stack Developer",
   location:  "Building from the open web",
   currently: "building in public",
   stack:     ["HTML", "JavaScript", "CSS", "SCSS", "Python", "TypeScript"],
